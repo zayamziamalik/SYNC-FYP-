@@ -1,0 +1,4 @@
+/* App-level overrides are handled via Tailwind utility classes.
+ * This file is intentionally minimal to avoid conflicting with
+ * the full-width, dashboard-style layout.
+ */

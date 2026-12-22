@@ -1,0 +1,649 @@
+[
+  {
+    "business_name": "Luxe Timepieces",
+    "description": "We are a luxury watch brand looking for sophisticated influencers to showcase our new collection. Target audience: high-net-worth individuals, fashion enthusiasts.",
+    "budget_min": 5000,
+    "budget_max": 20000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.6,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.1,
+        "Lifestyle": 0.3,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 0.0,
+        "Macro": 1.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 163,
+        "budget_min": 5000,
+        "budget_max": 20000,
+        "budget_avg": 12500.0,
+        "top_niche": "Fashion",
+        "top_popularity": "Macro"
+      }
+    }
+  },
+  {
+    "business_name": "FitLife Supplements",
+    "description": "Organic protein powder company targeting fitness enthusiasts and gym-goers. We want energetic content creators who post workout routines.",
+    "budget_min": 500,
+    "budget_max": 2000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.7,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.0,
+        "Gaming": 0.0,
+        "Sports": 0.1,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.2,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.33,
+        "Mid": 0.67,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 137,
+        "budget_min": 500,
+        "budget_max": 2000,
+        "budget_avg": 1250.0,
+        "top_niche": "Fitness",
+        "top_popularity": "Mid"
+      }
+    }
+  },
+  {
+    "business_name": "Indie Game Studio",
+    "description": "Launching a new retro-style pixel art RPG. Need gamers who stream on Twitch/YouTube and love indie games.",
+    "budget_min": 200,
+    "budget_max": 1000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.2,
+        "Beauty": 0.0,
+        "Lifestyle": 0.0,
+        "Gaming": 0.8,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.8,
+        "Mid": 0.2,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 105,
+        "budget_min": 200,
+        "budget_max": 1000,
+        "budget_avg": 600.0,
+        "top_niche": "Gaming",
+        "top_popularity": "Micro"
+      }
+    }
+  },
+  {
+    "business_name": "Urban Coffee Roasters",
+    "description": "Local artisanal coffee shop in NYC. Looking for lifestyle and food influencers to drive foot traffic.",
+    "budget_min": 100,
+    "budget_max": 500,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.3,
+        "Travel": 0.1,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.6,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.8,
+        "Mid": 0.2,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 101,
+        "budget_min": 100,
+        "budget_max": 500,
+        "budget_avg": 300.0,
+        "top_niche": "Lifestyle",
+        "top_popularity": "Micro"
+      }
+    }
+  },
+  {
+    "business_name": "EcoWear Fashion",
+    "description": "Sustainable clothing brand made from recycled materials. We value authenticity and environmental awareness.",
+    "budget_min": 1000,
+    "budget_max": 5000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.6,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.1,
+        "Lifestyle": 0.3,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 1.0,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 107,
+        "budget_min": 1000,
+        "budget_max": 5000,
+        "budget_avg": 3000.0,
+        "top_niche": "Fashion",
+        "top_popularity": "Mid"
+      }
+    }
+  },
+  {
+    "business_name": "TechGadget Pro",
+    "description": "Reviewing the latest tech gadgets and smart home devices. Looking for tech reviewers with authoritative voices.",
+    "budget_min": 3000,
+    "budget_max": 8000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.7,
+        "Beauty": 0.0,
+        "Lifestyle": 0.1,
+        "Gaming": 0.2,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 0.4,
+        "Macro": 0.6,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 111,
+        "budget_min": 3000,
+        "budget_max": 8000,
+        "budget_avg": 5500.0,
+        "top_niche": "Tech",
+        "top_popularity": "Macro"
+      }
+    }
+  },
+  {
+    "business_name": "GlowUp Cosmetics",
+    "description": "Vegan skincare line for Gen Z. Bright, colorful, and fun aesthetic. Tutorials and GRWM videos.",
+    "budget_min": 2000,
+    "budget_max": 6000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.6000000000000001,
+        "Lifestyle": 0.30000000000000004,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.10000000000000002,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 0.75,
+        "Macro": 0.25,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 94,
+        "budget_min": 2000,
+        "budget_max": 6000,
+        "budget_avg": 4000.0,
+        "top_niche": "Beauty",
+        "top_popularity": "Mid"
+      }
+    }
+  },
+  {
+    "business_name": "Wanderlust Travel Gear",
+    "description": "Premium luggage and travel accessories. Looking for travel vloggers and photographers.",
+    "budget_min": 4000,
+    "budget_max": 10000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.6,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.1,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.3,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 0.17,
+        "Macro": 0.83,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 86,
+        "budget_min": 4000,
+        "budget_max": 10000,
+        "budget_avg": 7000.0,
+        "top_niche": "Travel",
+        "top_popularity": "Macro"
+      }
+    }
+  },
+  {
+    "business_name": "PetPals Toys",
+    "description": "Durable and safe toys for dogs and cats. We love cute pet content!",
+    "budget_min": 300,
+    "budget_max": 900,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.1,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.6,
+        "Photography": 0.3,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.8,
+        "Mid": 0.2,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 66,
+        "budget_min": 300,
+        "budget_max": 900,
+        "budget_avg": 600.0,
+        "top_niche": "Parenting",
+        "top_popularity": "Micro"
+      }
+    }
+  },
+  {
+    "business_name": "CryptoFin App",
+    "description": "New cryptocurrency trading platform. Need finance influencers to explain features and benefits.",
+    "budget_min": 5000,
+    "budget_max": 15000,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.30000000000000004,
+        "Beauty": 0.0,
+        "Lifestyle": 0.0,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.6000000000000001,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0,
+        "Finance": 0.10000000000000002
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 0.0,
+        "Macro": 1.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 95,
+        "budget_min": 5000,
+        "budget_max": 15000,
+        "budget_avg": 10000.0,
+        "top_niche": "Business",
+        "top_popularity": "Macro"
+      }
+    }
+  },
+  {
+    "business_name": "HomeChef Kits",
+    "description": "Meal kit delivery service for busy families. Focus on quick, healthy, and delicious home cooking.",
+    "budget_min": 1500,
+    "budget_max": 4500,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.3,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.0,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.1,
+        "Parenting": 0.6,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 1.0,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 97,
+        "budget_min": 1500,
+        "budget_max": 4500,
+        "budget_avg": 3000.0,
+        "top_niche": "Parenting",
+        "top_popularity": "Mid"
+      }
+    }
+  },
+  {
+    "business_name": "YogaZen Studio",
+    "description": "Online yoga and meditation classes. Looking for wellness and mindfulness influencers.",
+    "budget_min": 400,
+    "budget_max": 1200,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.30000000000000004,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.0,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.6000000000000001,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.0,
+        "Other": 0.0,
+        "Wellness": 0.10000000000000002
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.55,
+        "Mid": 0.45,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 85,
+        "budget_min": 400,
+        "budget_max": 1200,
+        "budget_avg": 800.0,
+        "top_niche": "Health",
+        "top_popularity": "Micro"
+      }
+    }
+  },
+  {
+    "business_name": "StreetStyle Kicks",
+    "description": "Limited edition sneaker drops. Hypebeast culture and urban fashion.",
+    "budget_min": 2500,
+    "budget_max": 7500,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.6000000000000001,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.30000000000000004,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.0,
+        "Comedy": 0.10000000000000002,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.0,
+        "Mid": 0.5,
+        "Macro": 0.5,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 67,
+        "budget_min": 2500,
+        "budget_max": 7500,
+        "budget_avg": 5000.0,
+        "top_niche": "Fashion",
+        "top_popularity": "Mid"
+      }
+    }
+  },
+  {
+    "business_name": "GreenThumb Gardening",
+    "description": "Organic fertilizers and gardening tools. Targeting plant parents and home improvement enthusiasts.",
+    "budget_min": 150,
+    "budget_max": 600,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.6000000000000001,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.0,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.30000000000000004,
+        "Photography": 0.10000000000000002,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.8,
+        "Mid": 0.2,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 98,
+        "budget_min": 150,
+        "budget_max": 600,
+        "budget_avg": 375.0,
+        "top_niche": "Lifestyle",
+        "top_popularity": "Micro"
+      }
+    }
+  },
+  {
+    "business_name": "BookWorm Box",
+    "description": "Monthly book subscription service. Looking for #BookTok and #Bookstagram creators.",
+    "budget_min": 100,
+    "budget_max": 400,
+    "prediction": {
+      "niche_probabilities": {
+        "Fashion": 0.0,
+        "Fitness": 0.0,
+        "Food": 0.0,
+        "Travel": 0.0,
+        "Tech": 0.0,
+        "Beauty": 0.0,
+        "Lifestyle": 0.6,
+        "Gaming": 0.0,
+        "Sports": 0.0,
+        "Music": 0.0,
+        "Art": 0.0,
+        "Education": 0.1,
+        "Business": 0.0,
+        "Health": 0.0,
+        "Parenting": 0.0,
+        "Photography": 0.3,
+        "Comedy": 0.0,
+        "Other": 0.0
+      },
+      "popularity_probabilities": {
+        "Nano": 0.0,
+        "Micro": 0.8,
+        "Mid": 0.2,
+        "Macro": 0.0,
+        "Mega": 0.0
+      },
+      "processed_data": {
+        "description_length": 82,
+        "budget_min": 100,
+        "budget_max": 400,
+        "budget_avg": 250.0,
+        "top_niche": "Lifestyle",
+        "top_popularity": "Micro"
+      }
+    }
+  }
+]

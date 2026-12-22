@@ -1,0 +1,16 @@
+business_name,business_niche,business_budget,rank,match_score,influencer_handle,influencer_niche,influencer_tier,influencer_followers,influencer_price,niche_score,budget_score,price_position,recommendation_status,niche_explanation,tier_explanation
+Luxe Timepieces,Fashion,$5000-$20000,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+FitLife Supplements,Fitness,$500-$2000,1,0.5713,theflorencefarah,Fitness,Mid,54931,$524.87-$974.75,0.8427,0.2999,within_budget,selected,Classified as Fitness based on bio keywords and content analysis. Confidence score: 0.60.,"Identified as Mid Tier influencer with 54,931 followers and 0.29% engagement rate."
+Indie Game Studio,Gaming,$200-$1000,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+Urban Coffee Roasters,Lifestyle,$100-$500,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+EcoWear Fashion,Fashion,$1000-$5000,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+TechGadget Pro,Tech,$3000-$8000,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+GlowUp Cosmetics,Beauty,$2000-$6000,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+Wanderlust Travel Gear,Travel,$4000-$10000,1,0.4414,hamids9898,Travel,Mega,1512722,$11118.51-$20648.66,0.8828,0.0,too_expensive,selected,Classified as Travel based on bio keywords and content analysis. Confidence score: 0.70.,"Identified as Mega Tier influencer with 1,512,722 followers and 0.14% engagement rate."
+PetPals Toys,Parenting,$300-$900,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+CryptoFin App,Business,$5000-$15000,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+HomeChef Kits,Parenting,$1500-$4500,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+YogaZen Studio,Health,$400-$1200,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+StreetStyle Kicks,Fashion,$2500-$7500,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+GreenThumb Gardening,Lifestyle,$150-$600,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
+BookWorm Box,Lifestyle,$100-$400,1,,No influencer recommended,,,,,,,no_match,no_influencer_recommended,,
